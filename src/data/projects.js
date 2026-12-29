@@ -1,5 +1,4 @@
-// TEMPEL di sini 8 proyek dari file Project.jsx lama (title, description, link).
-// Cukup tambahkan "export" di depan array dan pastikan import gambarnya seperti di bawah.
+
 import project1 from "../assets/project1.png";
 import project2 from "../assets/project2.png";
 import project3 from "../assets/project3.png";
@@ -8,12 +7,16 @@ import project5 from "../assets/project5.png";
 import project6 from "../assets/project6.png";
 import project7 from "../assets/project7.png";
 import project8 from "../assets/project8.png";
+import project9 from "../assets/project9.png";
+import project10 from "../assets/project10.png";
+import project11 from "../assets/project11.png";
 
 export const projects = [
   {
     id: 1,
     title: "Website - SobatTani",
-    description: "solutions for creating agricultural regeneration by realizing the competitiveness of young farmers progressing through food and feed technology available on this website.",
+    description:
+      "A digital platform supporting agricultural regeneration by empowering young farmers through accessible food and feed technology solutions.",
     image: project1,
     link: "https://github.com/username/project1",
   },
@@ -21,7 +24,7 @@ export const projects = [
     id: 2,
     title: "Website - Inventy",
     description:
-      "suppliers of necessities from factories directly to intermediary shops without any benefit so that people can enjoy affordable distribution prices for re-commercial use.",
+      "A direct distribution platform connecting factories with intermediary retailers to simplify product procurement and provide more affordable distribution prices.",
     image: project2,
     link: "https://github.com/username/project2",
   },
@@ -29,7 +32,7 @@ export const projects = [
     id: 3,
     title: "Website - Monitoring TPS Surabaya",
     description:
-      "This landfill monitoring is assumed to be the final disposal of community waste which will be useful as a forum for information in choosing a waste disposal site.",
+      "A web-based waste disposal monitoring system that provides location-based information to help users identify and select appropriate waste disposal facilities.",
     image: project3,
     link: "https://github.com/username/project3",
   },
@@ -37,44 +40,64 @@ export const projects = [
     id: 4,
     title: "Website - Absensi Face Recognition GPS",
     description:
-      "The employee attendance website uses camera scans and the QR code will be generated automatically and detects whereabouts via GPS, making it easier for employees to take attendance quickly, easily and efficiently.",
+      "An employee attendance platform integrating facial recognition, automatic QR code generation, and GPS-based location verification to streamline attendance recording.",
     image: project4,
     link: "https://github.com/username/project4",
   },
   {
     id: 5,
     title: "UI Design - HydrateX",
-    description: `This website is designed to help users in regulating water levels in their bodies effectively
-  while monitoring other body health metrics such as heart rate, calories, and sleeping time. By utilizing the latest technology, HydrateX will provide a comprehensive solution to support a healthy and active lifestyle.`,
+    description:
+      "A health monitoring interface designed to help users manage daily hydration while tracking essential wellness metrics, including heart rate, calories, and sleep duration.",
     image: project5,
     link: "https://github.com/username/project5",
   },
-
   {
     id: 6,
     title: "Website - E-RCE",
     description:
-      "emergency services for people who need help such as traffic accidents, fires, and ambulance services. Apart from that, this application can also be an information system for organizations operating in the humanitarian sector such as PMI, PSC, and other private organizations.",
+      "An emergency response platform that connects people with essential assistance services, including ambulance, fire, and traffic accident response, while supporting humanitarian organizations.",
     image: project6,
     link: "https://github.com/username/project6",
   },
-
   {
     id: 7,
-    title:
-      "Stunlator - Stunting Data Collection & Calculation System in Indonesia",
+    title: "Stunlator - Stunting Data Collection & Calculation System in Indonesia",
     description:
-      "STUNLATOR Web is a web-based stunting data management and calculation system that implements region based data input at the district/city (Kabupaten/Kota) level using dynamically retrieved administrative data. The system allows users to input actual and target values for five key indicators stunting prevalence, prelacteal feeding, exclusive breastfeeding, complementary feeding (MP-ASI), and growth monitoring which are then validated and processed server-side.",
+      "A web-based stunting data management and calculation system featuring region-based data input, dynamic administrative data integration, and server-side validation of five key stunting indicators.",
     image: project7,
     link: "https://github.com/username/project7",
   },
-
   {
     id: 8,
     title: "Web Based Flood Monitoring System",
     description:
-      "Community users are able to submit flood reports by providing a report title, photographic evidence, and location data that is automatically captured through real-time map integration, eliminating the need for manual address input. Users can track the history of their submitted reports, monitor the confirmation status of floods that have been validated by administrators, and access flood-prone area analysis based on report accumulation, where areas with more than five reports are classified as flood-prone. In addition, the system provides flood potential analysis derived from the total number of identified flood-prone areas. Users can also communicate directly with regional administrators through a messaging feature for follow-up reporting or clarification purposes.",
+      "A community-based flood monitoring platform that supports location-aware flood reporting, photographic evidence submission, report history tracking, administrator verification, flood-prone area analysis, and direct communication with regional administrators.",
     image: project8,
     link: "https://github.com/username/project8",
+  },
+  {
+    id: 9,
+    title: "Jejak Puncak – Beyond the Trail Navigation",
+    description:
+      "An interactive WebGIS platform designed to enhance mountain exploration through geospatial visualization and intelligent trail navigation. Integrates 2D/3D terrain mapping, GPS-based live positioning, elevation profiling, and route simulation to help hikers explore trails and monitor their journeys. Supports GPX import/export, offline map access, and interactive route analysis, delivering a comprehensive digital experience for planning and navigating mountain adventures.",
+    image: project9,
+    link: "https://thriving-medovik-ea9974.netlify.app/",
+  },
+  {
+    id: 10,
+    title: "TransJakarta – Reimagined Transit Experience",
+    description:
+      "A smart public transportation platform redesign that enhances the TransJakarta user experience through interactive route exploration, real-time bus tracking, and intelligent journey planning. Integrates GTFS transit data with Leaflet maps and MQTT-based GPS updates to provide bus locations, nearby stops, route details, estimated arrivals, and fare information. Additional features include direct-route planning, next-stop notifications, favorite routes, monthly fare calculations",
+    image: project10,
+    link: "https://gleaming-starship-a72cc9.netlify.app/",
+  },
+  {
+    id: 11,
+    title: "TselShowcase - Product Review & Comparison Platform",
+    description:
+      "An interactive Telkomsel product catalog featuring rotatable 3D product models, detailed product information, pricing references, product stories, and comparison features to help users explore and choose connectivity services.",
+    image: project11,
+    link: "https://unrivaled-melba-ef3a0a.netlify.app/",
   },
 ];
