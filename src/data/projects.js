@@ -82,7 +82,7 @@ export const projects = [
     description:
       "An interactive WebGIS platform designed to enhance mountain exploration through geospatial visualization and intelligent trail navigation. Integrates 2D/3D terrain mapping, GPS-based live positioning, elevation profiling, and route simulation to help hikers explore trails and monitor their journeys. Supports GPX import/export, offline map access, and interactive route analysis, delivering a comprehensive digital experience for planning and navigating mountain adventures.",
     image: project9,
-    link: "https://thriving-medovik-ea9974.netlify.app/",
+    link: "https://rad-chimera-ba91e7.netlify.app/",
   },
   {
     id: 10,
